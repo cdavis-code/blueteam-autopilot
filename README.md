@@ -17,7 +17,7 @@
 
 🎬 **[Watch Demo Video](https://youtu.be/IbpzVH3cYus)** · 📊 **[View Slides](https://docs.google.com/presentation/d/e/2PACX-1vSsBonXp9VJgpyn-bjStEx8Y80QvS4sAPU4RvIrPA15Jd3LJJkaxG4agW8KyfnVXNSqmAdXhUbrx7He/pub?start=false&loop=false&delayms=3000)**
 
-[🚀 Quick Start ↓](#-quick-start-demo-mode) · [📖 Guided Walkthrough](quick-start.md) · [What It Does ↓](#what-it-does) · [Architecture ↓](#architecture)
+[🚀 Quick Start ↓](#-quick-start-demo-mode) · [📖 Guided Walkthrough](QUICK_START.md) · [What It Does ↓](#what-it-does) · [Architecture ↓](#architecture)
 
 </div>
 
